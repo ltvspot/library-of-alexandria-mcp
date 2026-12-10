@@ -68,6 +68,14 @@ The server is listed on Glama at [glama.ai/mcp/servers/ltvspot/library-of-alexan
 
 The API version is a date, sent back in the `LOA-Version` header (`2026-10-25`). Changes are announced on the developer page.
 
+## Links
+
+- [Library of Alexandria](https://libraryofalexandria.com): 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial.
+- [The free shelf](https://libraryofalexandria.com/collections/free-books), the titles that `list_free_shelf` and `read_free_chapter` return
+- [Learn languages with the classics](https://libraryofalexandria.com/pages/learn-languages)
+- [Developer page](https://libraryofalexandria.com/pages/developers): announcements and changes
+- Dataset of 1,293 classics and their 6,663 language editions: [Hugging Face](https://huggingface.co/datasets/loa-press/classics-reading-list), [Zenodo (DOI 10.5281/zenodo.25034330)](https://doi.org/10.5281/zenodo.25034330)
+
 ## Licence
 
 MIT, see [LICENSE](LICENSE). The library's tools return catalogue facts, short summaries and free parts as the service allows; the licence covers this code and these documents, not the books.
