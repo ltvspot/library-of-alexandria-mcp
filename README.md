@@ -51,6 +51,12 @@ The answer is `{"ok": true, "data": {...}, "source": "Library of Alexandria, lib
 
 The generated files (`openapi/`, `function-tools/`) are made from the service's own code; a test in the service fails when they are out of date.
 
+## Try it on Glama
+
+[![Library of Alexandria MCP server](https://glama.ai/mcp/servers/ltvspot/library-of-alexandria-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ltvspot/library-of-alexandria-mcp)
+
+The server is listed on Glama at [glama.ai/mcp/servers/ltvspot/library-of-alexandria-mcp](https://glama.ai/mcp/servers/ltvspot/library-of-alexandria-mcp). There you can browse the server's tools and check its quality score, and test the server online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you connect it.
+
 ## Rules of the library, for everyone who quotes it
 
 - Say what the answer says; use the `url` of a title as given; never invent a price or an offer.
