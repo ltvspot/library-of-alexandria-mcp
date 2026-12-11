@@ -1,5 +1,7 @@
 # Library of Alexandria for developers
 
+**Library of Alexandria: 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial.** This repository holds the library's read-only [MCP server](https://registry.modelcontextprotocol.io/v0/servers/io.github.ltvspot%2Flibrary-of-alexandria/versions/latest) (`io.github.ltvspot/library-of-alexandria` in the official MCP Registry), REST API, SDKs and command line, and points to its open OPDS 1.2 feed.
+
 The library's catalogue, its free shelf and its print editions, as one small set of **read-only tools** that any program, assistant or model can call. There is no key and nothing to sign up for. The tools never sign anyone in, take a payment or change anything; every title they return carries the address of its page on libraryofalexandria.com, where a person reads, listens, prints or starts.
 
 Three doors lead to the same eight tools:
@@ -24,6 +26,38 @@ Three doors lead to the same eight tools:
 | `get_publisher_info` | who publishes the library, the languages, the terms and privacy pages |
 
 A summary, a sample page or a free-shelf chapter that is not open yet (a title, a language, or all texts before they go online) answers plainly that it "opens here soon"; the tools then fill in without any change on your side. The text tools count the words they hand out for each client (72,000 a day and 48,000 an hour) and show what is left in `budget`.
+
+## Live MCP server
+
+- Endpoint (Streamable HTTP, no key): `https://mcp.libraryofalexandria.com/mcp`
+- Official MCP Registry entry: `io.github.ltvspot/library-of-alexandria` ([registry record](https://registry.modelcontextprotocol.io/v0/servers/io.github.ltvspot%2Flibrary-of-alexandria/versions/latest))
+- Glama listing: [glama.ai/mcp/servers/ltvspot/library-of-alexandria-mcp](https://glama.ai/mcp/servers/ltvspot/library-of-alexandria-mcp)
+
+The eight tools below are the open, no-sign-in core. The live server also lists study-guide, quotation, recommendation and print-quote tools (for example `browse_collection`, `get_themes`, `get_chapter_summary`, `find_quote_source`, `explain_phrase`, `recommend_classics`, `quote_custom_print`) and member tools that only answer for a signed-in member; call `tools/list` for the current set.
+
+## OPDS catalog (OPDS 1.2, Atom)
+
+A public OPDS 1.2 feed of the free shelf is live at **[read.libraryofalexandria.com/opds](https://read.libraryofalexandria.com/opds)** (also at [api.libraryofalexandria.com/opds](https://api.libraryofalexandria.com/opds)). Point any OPDS reader (KOReader, Thorium, Foliate, Calibre and others) at it.
+
+- Root navigation feed: `https://read.libraryofalexandria.com/opds` lists the languages.
+- English acquisition feed: `https://read.libraryofalexandria.com/opds/en/free` (12 titles at the time of writing; an OpenSearch description is linked from the feed).
+- Every entry links to its reading page on libraryofalexandria.com.
+
+## Reference hubs on libraryofalexandria.com
+
+| Hub | What it is |
+|---|---|
+| [Library index](https://libraryofalexandria.com/pages/library-index) | the index of the library's authors, subjects and collections |
+| [Ethiopian Bible](https://libraryofalexandria.com/pages/ethiopian-bible) | the Ethiopian Bible and its 88 books |
+| [Ethiopian Bible vs KJV](https://libraryofalexandria.com/pages/ethiopian-bible-vs-kjv) | the canon compared side by side |
+| [88 books of the Ethiopian Bible](https://libraryofalexandria.com/pages/88-books-ethiopian-bible) | the list of the books |
+| [Apocrypha](https://libraryofalexandria.com/pages/apocrypha) | guide to the Apocrypha |
+| [Books removed from the Bible](https://libraryofalexandria.com/pages/books-removed-from-the-bible) | guide to the books outside the common canon |
+| [Book of Enoch guide](https://libraryofalexandria.com/pages/book-of-enoch-guide) | reading guide |
+| [Book of Jubilees](https://libraryofalexandria.com/pages/book-of-jubilees) | reading guide |
+| [Reading lists](https://libraryofalexandria.com/pages/reading-lists) | ready-made reading lists |
+| [Free shelf](https://libraryofalexandria.com/collections/free-books) | the free-to-read titles that `list_free_shelf` returns |
+| [For librarians](https://libraryofalexandria.com/pages/for-librarians) | catalogue and open-data pages for libraries |
 
 ## Try it in a minute
 

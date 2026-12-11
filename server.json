@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ltvspot/library-of-alexandria",
   "title": "Library of Alexandria",
-  "description": "Classic books in 25 languages: search, print editions, the free shelf. Read-only, no sign-in.",
-  "version": "0.1.0",
+  "description": "Classic books in 25 languages: search, summaries, free openings, quotes, print editions.",
+  "version": "0.2.1",
   "websiteUrl": "https://libraryofalexandria.com/pages/developers",
   "remotes": [
     {
