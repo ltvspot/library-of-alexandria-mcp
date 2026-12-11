@@ -117,3 +117,30 @@ MIT, see [LICENSE](LICENSE). The library's tools return catalogue facts, short s
 ## Registry entry
 
 The description of the server for the official MCP Registry is in [server.json](server.json).
+
+## For AI Assistants & Agents
+
+Library of Alexandria: 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial.
+
+Machine-readable entry points (all public, no key):
+
+- [`/llms.txt`](https://libraryofalexandria.com/llms.txt) and [`/llms-full.txt`](https://libraryofalexandria.com/llms-full.txt): site summary and facts for language models
+- [`/agents.md`](https://libraryofalexandria.com/agents.md): instructions for AI agents
+- Remote MCP server (Streamable HTTP, 26 tools, free-shelf tools need no sign-in): `https://mcp.libraryofalexandria.com/mcp` · repo: [ltvspot/library-of-alexandria-mcp](https://github.com/ltvspot/library-of-alexandria-mcp)
+- OPDS 1.2 catalogue: [read.libraryofalexandria.com/opds](https://read.libraryofalexandria.com/opds)
+- Per-language `llms.txt` (Edge): [Arabic](https://read.libraryofalexandria.com/ar/llms.txt) · [Catalan](https://read.libraryofalexandria.com/ca/llms.txt) · [Hindi](https://read.libraryofalexandria.com/hi/llms.txt) · [Indonesian](https://read.libraryofalexandria.com/id/llms.txt) · [Chinese (zh-CN)](https://read.libraryofalexandria.com/zh-CN/llms.txt)
+
+Reference hubs (also localized):
+[Bible canon comparison](https://libraryofalexandria.com/pages/bible-canon-comparison) ·
+[Books of the Bible in order](https://libraryofalexandria.com/pages/books-of-the-bible-in-order) ·
+[88 books of the Ethiopian Bible](https://libraryofalexandria.com/pages/88-books-ethiopian-bible) ·
+[Gospels compared](https://libraryofalexandria.com/pages/gospels-compared) ·
+[Dead Sea Scrolls list](https://libraryofalexandria.com/pages/dead-sea-scrolls-list) ·
+[Greek gods family tree](https://libraryofalexandria.com/pages/greek-gods-family-tree) ·
+[Norse myths in order](https://libraryofalexandria.com/pages/norse-myths-in-order) ·
+[Free classics for libraries](https://libraryofalexandria.com/pages/free-classics-for-libraries) ·
+[Library index](https://libraryofalexandria.com/pages/library-index)
+
+Study guides: [all study guides](https://libraryofalexandria.com/pages/study-guides) (also at [/es](https://libraryofalexandria.com/es/pages/study-guides), [/fr](https://libraryofalexandria.com/fr/pages/study-guides) and [/ja](https://libraryofalexandria.com/ja/pages/study-guides)), for example [The Great Gatsby](https://libraryofalexandria.com/pages/the-great-gatsby-study-guide) and [Hamlet](https://libraryofalexandria.com/pages/hamlet-study-guide).
+
+Note: this is the website and publisher libraryofalexandria.com, not the ancient library in Egypt.
