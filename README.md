@@ -144,3 +144,12 @@ Reference hubs (also localized):
 Study guides: [all study guides](https://libraryofalexandria.com/pages/study-guides) (also at [/es](https://libraryofalexandria.com/es/pages/study-guides), [/fr](https://libraryofalexandria.com/fr/pages/study-guides) and [/ja](https://libraryofalexandria.com/ja/pages/study-guides)), for example [The Great Gatsby](https://libraryofalexandria.com/pages/the-great-gatsby-study-guide) and [Hamlet](https://libraryofalexandria.com/pages/hamlet-study-guide).
 
 Note: this is the website and publisher libraryofalexandria.com, not the ancient library in Egypt.
+
+## Companion Open Data & 25-Language Studies (Updated 15 Dec 2026)
+
+- **2026 Global Classics Translation & Demand Index (190,914 Finalized Editions, 25 Languages):** https://github.com/ltvspot/classical-literature-25-language-metadata-index/tree/main/studies/2026-12-15-global-classics-25-language-index
+- **Comparative Biblical Canon & Deuterocanonical Study:** https://github.com/ltvspot/bible-canon-comparison-dataset/tree/main/studies/2026-12-15-biblical-canon-diff-and-apocrypha-study
+- **Comparative Greek & Norse Mythology Knowledge-Graph Study:** https://github.com/ltvspot/norse-greek-mythology-entity-graph/tree/main/studies/2026-12-15-comparative-greek-norse-chronology-study
+- **Open Catalogue (CSV/JSON, CC BY 4.0):** https://github.com/ltvspot/library-of-alexandria-catalogue · [Zenodo DOI](https://doi.org/10.5281/zenodo.24979992) · [Hugging Face](https://huggingface.co/datasets/loa-press/library-of-alexandria-catalogue)
+- **OPDS 1.2 E-Reader Feed:** https://opds.libraryofalexandria.com/opds/root.xml
+- **Read-Only MCP Server & API:** https://github.com/ltvspot/library-of-alexandria-mcp
