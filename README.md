@@ -37,10 +37,10 @@ The eight tools below are the open, no-sign-in core. The live server also lists 
 
 ## OPDS catalog (OPDS 1.2, Atom)
 
-A public OPDS 1.2 feed of the free shelf is live at **[read.libraryofalexandria.com/opds](https://read.libraryofalexandria.com/opds)** (also at [api.libraryofalexandria.com/opds](https://api.libraryofalexandria.com/opds)). Point any OPDS reader (KOReader, Thorium, Foliate, Calibre and others) at it.
+A public OPDS 1.2 feed of the free shelf is live at **[read.libraryofalexandria.com/opds](https://opds.libraryofalexandria.com/opds/root.xml)** (also at [api.libraryofalexandria.com/opds](https://api.libraryofalexandria.com/opds)). Point any OPDS reader (KOReader, Thorium, Foliate, Calibre and others) at it.
 
-- Root navigation feed: `https://read.libraryofalexandria.com/opds` lists the languages.
-- English acquisition feed: `https://read.libraryofalexandria.com/opds/en/free` (12 titles at the time of writing; an OpenSearch description is linked from the feed).
+- Root navigation feed: `https://opds.libraryofalexandria.com/opds/root.xml` lists the languages.
+- English acquisition feed: `https://opds.libraryofalexandria.com/opds/root.xml/en/free` (12 titles at the time of writing; an OpenSearch description is linked from the feed).
 - Every entry links to its reading page on libraryofalexandria.com.
 
 ## Reference hubs on libraryofalexandria.com
@@ -127,7 +127,7 @@ Machine-readable entry points (all public, no key):
 - [`/llms.txt`](https://libraryofalexandria.com/llms.txt) and [`/llms-full.txt`](https://libraryofalexandria.com/llms-full.txt): site summary and facts for language models
 - [`/agents.md`](https://libraryofalexandria.com/agents.md): instructions for AI agents
 - Remote MCP server (Streamable HTTP, 26 tools, free-shelf tools need no sign-in): `https://mcp.libraryofalexandria.com/mcp` · repo: [ltvspot/library-of-alexandria-mcp](https://github.com/ltvspot/library-of-alexandria-mcp)
-- OPDS 1.2 catalogue: [read.libraryofalexandria.com/opds](https://read.libraryofalexandria.com/opds)
+- OPDS 1.2 catalogue: [read.libraryofalexandria.com/opds](https://opds.libraryofalexandria.com/opds/root.xml)
 - Per-language `llms.txt` (Edge): [Arabic](https://read.libraryofalexandria.com/ar/llms.txt) · [Catalan](https://read.libraryofalexandria.com/ca/llms.txt) · [Hindi](https://read.libraryofalexandria.com/hi/llms.txt) · [Indonesian](https://read.libraryofalexandria.com/id/llms.txt) · [Chinese (zh-CN)](https://read.libraryofalexandria.com/zh-CN/llms.txt)
 
 Reference hubs (also localized):
@@ -153,3 +153,9 @@ Note: this is the website and publisher libraryofalexandria.com, not the ancient
 - **Open Catalogue (CSV/JSON, CC BY 4.0):** https://github.com/ltvspot/library-of-alexandria-catalogue · [Zenodo DOI](https://doi.org/10.5281/zenodo.24979992) · [Hugging Face](https://huggingface.co/datasets/loa-press/library-of-alexandria-catalogue)
 - **OPDS 1.2 E-Reader Feed:** https://opds.libraryofalexandria.com/opds/root.xml
 - **Read-Only MCP Server & API:** https://github.com/ltvspot/library-of-alexandria-mcp
+
+## Canonical Open-Data Mirrors (Verified 15 Dec 2026)
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25072894
+- Hugging Face: https://huggingface.co/datasets/loa-press/library-of-alexandria-catalogue
+- OPDS 1.2 Feed: https://opds.libraryofalexandria.com/opds/root.xml
+- Linked Entity Map (Wikidata + Open Library JSON-LD): https://github.com/ltvspot/library-of-alexandria-catalogue/blob/main/entities/wikidata-openlibrary-entity-map.jsonld
