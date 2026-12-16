@@ -1,4 +1,6 @@
 # Library of Alexandria for developers
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ltvspot-library-of-alexandria-mcp-62657fc4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ltvspot-library-of-alexandria-mcp-62657fc4)
+
 
 **Library of Alexandria: 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial.** This repository holds the library's read-only [MCP server](https://registry.modelcontextprotocol.io/v0/servers/io.github.ltvspot%2Flibrary-of-alexandria/versions/latest) (`io.github.ltvspot/library-of-alexandria` in the official MCP Registry), REST API, SDKs and command line, and points to its open OPDS 1.2 feed.
 
